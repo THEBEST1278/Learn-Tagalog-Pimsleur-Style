@@ -34,8 +34,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3e9c887764` | Hapon | HA-pon | example in the note for: good afternoon |  |
 | `755ea35d82` | Magandang gabi po! | ma-gan-DANG ga-BEE po! | good evening |  |
 | `84cb341785` | Gabi | ga-BEE | example in the note for: good evening |  |
-| `f61b46bc17` | Ako si Marco. | a-KO see MAR-ko. | my name is {Marco/Liza} |  |
-| `79ac298b9f` | Si | see | example in the note for: my name is {Marco/Liza} |  |
+| `f61b46bc17` | Ako si Marco. | a-KO see MAR-ko. | my name is Marco |  |
+| `79ac298b9f` | Si | see | example in the note for: my name is Marco |  |
 | `ca2909cf4b` | Ano ang pangalan mo? | a-NO ang pa-NGA-lan mo? | what's your name? (to someone your age) |  |
 | `847820b82e` | pangalan mo? | pa-NGA-lan mo? | part of: what's your name? (to someone your age) |  |
 | `e6b262e775` | Ano | a-NO | example in the note for: what's your name? (to someone your age) |  |
@@ -64,7 +64,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `fe4f6ff409` | Kita | kee-TA | example in the note for: see you again! |  |
 | `6a4aa867bc` | tayo | TA-yo | example in the note for: see you again! |  |
 | `9967294a2a` | ulit | oo-LEET | example in the note for: see you again! |  |
-| `b71ecb163b` | Magandang umaga po! Ako po si Marco. | ma-gan-DANG oo-MA-ga po! a-KO po see MAR-ko. | conversation: Good morning! My name is {Marco/Liza}. |  |
+| `b71ecb163b` | Magandang umaga po! Ako po si Marco. | ma-gan-DANG oo-MA-ga po! a-KO po see MAR-ko. | conversation: Good morning! My name is Marco. |  |
 | `aba9d6d8e3` | Ako si Tess. Kumusta ka? | a-KO see tess. koo-moos-TA ka? | conversation: I'm Tess. How are you? |  |
 | `1c34e24244` | Mabuti po, salamat. Kayo po? | ma-BOO-tee po, sa-LA-mat. ka-YO po? | conversation: I'm fine, thank you. And you? |  |
 | `c1fef1d742` | Mabuti naman. O sige, ingat! | ma-BOO-tee na-MAN. o SEE-geh, EE-ngat! | conversation: I'm fine. All right, take care! |  |
@@ -596,7 +596,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c062a4e714` | Maligaya | ma-lee-GA-ya | example in the note for: have a good trip! |  |
 | `a2da5c0cb3` | paglalakbay | pag-la-lak-BAI | example in the note for: have a good trip! |  |
 | `ec1dc60edf` | Excuse me po, nawawala ang maleta ko. | excuse me po, na-wa-wa-LA' ang ma-LEH-ta ko. | conversation: Excuse me, my suitcase is missing. |  |
-| `302826109b` | Marco po. Heto po ang passport ko. | MAR-ko po. HEH-to po ang passport ko. | conversation: {Marco/Liza}. Here's my passport. |  |
+| `302826109b` | Marco po. Heto po ang passport ko. | MAR-ko po. HEH-to po ang passport ko. | conversation: Marco. Here's my passport. |  |
 | `bbfc0e2030` | Nagbabakasyon po ba kayo dito? | nag-ba-ba-ka-SHON po ba ka-YO DEE-to? | conversation: Are you here on holiday? |  |
 | `c20885edd9` | Opo. Dalawang linggo po ako dito. | O-po'. da-la-WANG leeng-GO po a-KO DEE-to. | conversation: Yes. I'm here for two weeks. |  |
 | `ff875fecd3` | Sandali lang po. Ito po ba ang maleta ninyo? | san-da-LEE' lang po. ee-TO po ba ang ma-LEH-ta neen-YO? | conversation: Just a moment. Is this your suitcase? |  |
@@ -1063,8 +1063,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `ec6b08776d` | Hello? | hello? | hello? (on the phone) |  |
 | `927f99e2a3` | Sino po sila? | SEE-no po see-LA? | who's this, please? |  |
-| `3b24d916e0` | Si Marco po ito. | see MAR-ko po ee-TO. | this is {Marco/Liza} |  |
-| `113119934b` | po ito. | po ee-TO. | part of: this is {Marco/Liza} |  |
+| `3b24d916e0` | Si Marco po ito. | see MAR-ko po ee-TO. | this is Marco |  |
+| `113119934b` | po ito. | po ee-TO. | part of: this is Marco |  |
 | `1a8f7ed37b` | Puwede po bang makausap si Jun? | PWEH-deh po bang ma-ka-OO-sap see jun? | can I speak to Jun? |  |
 | `5db83c89ff` | si Jun? | see jun? | part of: can I speak to Jun? |  |
 | `ace96a29d4` | Makausap | ma-ka-OO-sap | example in the note for: can I speak to Jun? |  |
