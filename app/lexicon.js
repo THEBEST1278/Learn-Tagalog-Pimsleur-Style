@@ -962,3 +962,20 @@ return {
   "yelo": L("ice", ["ice"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "sampung": { en: "ten (before a noun)", match: ["ten"] },
+  "caf": { en: "a café", match: ["café"] },
+  "café": { en: "a café", match: ["café"] },
+  "natin": { en: "we, our", match: ["we"] },
+  "hotel": { en: "a hotel", match: ["hotel"] },
+  "matagal": { en: "a long time", match: [] },
+  "pumasok": { en: "go in, go to work", match: ["go to work"] },
+  "Ana": { en: "Ana (a name)", match: ["ana"] },
+  "niyang": { en: "he, she (doing something)", match: ["she"] },
+  "sinabi": { en: "said", match: ["said"] },
+  "nag-aalala": { en: "worried", match: ["worried"] },
+  "pitakang": { en: "wallet (before another word)", match: ["wallet"] },
+  "huli": { en: "the end (sa huli: in the end)", match: ["the end"] },
+});

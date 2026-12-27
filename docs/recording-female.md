@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 1637 recorded so far.
+For a woman: these are the forms a woman says. 0 of 1669 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1832,3 +1832,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f147b29dcf` | Tatlumpu't dalawa. | tat-loom-POOT da-la-WA. | example for ’t: Thirty-two. |  |
 | `d637ed5ca3` | Mag-text ka | mag-text ka | name of Taglish (letter) |  |
 | `b7d3189ee1` | Nag-text ka na ba? | nag-text ka na ba? | example for Taglish: Have you texted yet? |  |
+
+## Short texts
+
+| File name | Tagalog | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `d8b73b2406` | sarado ngayon | sa-RA-do nga-YON | Signs in town: Closed today |  |
+| `213d5e935b` | labasan | la-BA-san | Signs in town: Exit |  |
+| `762cf7076b` | CR | see-AR | Signs in town: Toilet |  |
+| `cf4984371d` | botika | bo-TEE-ka | Signs in town: Pharmacy |  |
+| `88158e1a6a` | kumusta! ako si Liza. | koo-moos-TA! a-KO see LEE-sa. | Liza introduces herself: Hello! My name is Liza. |  |
+| `2b8bb03b62` | nakatira ako sa Maynila. | na-ka-tee-RA a-KO sa mai-NEE-la. | Liza introduces herself: I live in Manila. |  |
+| `fb99841069` | tatlumpung taong gulang na ako, at guro ako. | tat-loom-POONG ta-ONG GOO-lang na a-KO, at GOO-ro' a-KO. | Liza introduces herself: I'm thirty, and I'm a teacher. |  |
+| `a84817a670` | may asawa na ako, at dalawa ang anak ko. | mai a-SA-wa na a-KO, at da-la-WA ang a-NAK ko. | Liza introduces herself: I'm married and I have two children. |  |
+| `1cb8c97734` | gusto ko ang musika. | goos-TO ko ang MOO-see-ka. | Liza introduces herself: I like music. |  |
+| `9cd4c78599` | pumunta ka sa palengke, please. | poo-moon-TA ka sa pa-LENG-keh, please. | A shopping list: Please go to the market. |  |
+| `3efa6c8d39` | kailangan natin ng tinapay, gatas at itlog. | ka-ee-LA-ngan NA-teen nang tee-NA-pai, GA-tas at eet-LOG. | A shopping list: We need bread, milk and eggs. |  |
+| `203a983d28` | at isang kilo ng kamatis. | at ee-SANG KEE-lo nang ka-MA-tees. | A shopping list: And a kilo of tomatoes. |  |
+| `ec9463b5a8` | huwag kang bumili ng isda: ang mahal! | hwag kang boo-mee-LEE nang ees-DA': ang ma-HAL! | A shopping list: Don't buy fish: it's too expensive. |  |
+| `dd350517e7` | salamat! kita tayo mamayang gabi. | sa-LA-mat! KEE-ta TA-yo ma-ma-YANG ga-BEE. | A shopping list: Thank you! See you this evening. |  |
+| `9f1d0c416b` | kumusta! nasa Cebu na ako ngayon. | koo-moos-TA! NA-sa seh-BOO na a-KO nga-YON. | A message from Cebu: Hi! I'm in Cebu now. |  |
+| `a826ca6888` | unang beses ko dito, at ang ganda! | OO-nang BEH-ses ko DEE-to, at ang gan-DA! | A message from Cebu: This is my first time here, and it's very beautiful. |  |
+| `290b4f9c8f` | pumunta ako sa museo kahapon. | poo-moon-TA a-KO sa moo-SEH-o ka-HA-pon. | A message from Cebu: Yesterday I went to the museum. |  |
+| `bc4f0d1c53` | ang sarap ng pagkain, at mura lang. | ang sa-RAP nang pag-KA-een, at MOO-ra lang. | A message from Cebu: The food is very good, and it's cheap. |  |
+| `1afe8b96ef` | uulan bukas, kaya nasa hotel lang ako. | oo-oo-LAN BOO-kas, KA-ya NA-sa HO-tel lang a-KO. | A message from Cebu: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `9d56ea1bcb` | miss na kita! | miss na kee-TA! | A message from Cebu: I miss you! |  |
+| `517fcde6dd` | kumusta, anak! kumusta ka ngayon? | koo-moos-TA, a-NAK! koo-moos-TA ka nga-YON? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `6c6e1b560b` | sabi ng nanay mo, may lagnat ka. | SA-bee nang NA-nai mo, mai lag-NAT ka. | A message from Grandma: Your mum says you have a fever. |  |
+| `f2754748e9` | uminom ka ng tsaa at matulog ka nang matagal. | oo-mee-NOM ka nang cha-A at ma-TOO-log ka nang ma-TA-gal. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `a45e0ac161` | huwag kang pumasok sa trabaho bukas. | hwag kang poo-MA-sok sa tra-BA-ho BOO-kas. | A message from Grandma: Don't go to work tomorrow. |  |
+| `ac7c6ed242` | ipagdarasal kita. | ee-pag-da-ra-SAL kee-TA. | A message from Grandma: I'm praying for you. |  |
+| `45b6424bca` | magpagaling ka! pagpalain ka ng Diyos! | mag-pa-ga-LEENG ka! pag-pa-la-EEN ka nang jos! | A message from Grandma: Get well soon. God bless you! |  |
+| `b7f6e91607` | isang araw, pumunta si Ana sa palengke. | ee-SANG A-row, poo-moon-TA see A-na sa pa-LENG-keh. | The lost wallet: One day Ana went to the market. |  |
+| `c4abd5bf0d` | bigla niyang sinabi: "nasaan ang pitaka ko?" | beeg-LA' nyang see-NA-bee: "na-sa-AN ang pee-TA-ka' ko?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `28ca569c66` | nag-aalala siya. | nag-a-a-LA-la sha. | The lost wallet: She was very worried. |  |
+| `ad1b9dbd26` | sabi ng isang lalaki: "sa iyo ba ang pitakang ito?" | SA-bee nang ee-SANG la-LA-kee: "sa ee-YO ba ang pee-TA-kang ee-TO?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `ed6c00fa33` | "oo! salamat!" sabi ni Ana. | "O-o! sa-LA-mat!" SA-bee nee A-na. | The lost wallet: “Yes! Thank you!” said Ana. |  |
+| `fe9022c188` | sa huli, masaya siya. "salamat sa Diyos!" | sa HOO-lee, ma-sa-YA sha. "sa-LA-mat sa jos!" | The lost wallet: In the end she was happy. “Thank God!” |  |

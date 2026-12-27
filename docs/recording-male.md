@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 1637 recorded so far.
+For a man: these are the forms a man says. 0 of 1652 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1832,3 +1832,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f147b29dcf` | Tatlumpu't dalawa. | tat-loom-POOT da-la-WA. | example for ’t: Thirty-two. |  |
 | `d637ed5ca3` | Mag-text ka | mag-text ka | name of Taglish (letter) |  |
 | `b7d3189ee1` | Nag-text ka na ba? | nag-text ka na ba? | example for Taglish: Have you texted yet? |  |
+
+## Short texts
+
+| File name | Tagalog | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `d8b73b2406` | sarado ngayon | sa-RA-do nga-YON | Signs in town: Closed today |  |
+| `213d5e935b` | labasan | la-BA-san | Signs in town: Exit |  |
+| `762cf7076b` | CR | see-AR | Signs in town: Toilet |  |
+| `cf4984371d` | botika | bo-TEE-ka | Signs in town: Pharmacy |  |
+| `94faafa2d4` | kumusta! pasensya na, late ako. | koo-moos-TA! pa-SEN-sha na, late a-KO. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `747e9021fe` | ang lakas ng ulan. | ang la-KAS nang oo-LAN. | A friend who's late: It's raining a lot. |  |
+| `6f87dc42c4` | nasa bus ako. | NA-sa bus a-KO. | A friend who's late: I'm on the bus. |  |
+| `ba9254849a` | sampung minuto na lang, nasa café na ako. | SAM-poong mee-NOO-to na lang, NA-sa ka-FEH na a-KO. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `e5f46d0b62` | gutom na gutom na ako! kita tayo! | goo-TOM na goo-TOM na a-KO! KEE-ta TA-yo! | A friend who's late: I'm very hungry! See you soon! |  |
+| `b7f6e91607` | isang araw, pumunta si Ana sa palengke. | ee-SANG A-row, poo-moon-TA see A-na sa pa-LENG-keh. | The lost wallet: One day Ana went to the market. |  |
+| `c4abd5bf0d` | bigla niyang sinabi: "nasaan ang pitaka ko?" | beeg-LA' nyang see-NA-bee: "na-sa-AN ang pee-TA-ka' ko?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `28ca569c66` | nag-aalala siya. | nag-a-a-LA-la sha. | The lost wallet: She was very worried. |  |
+| `ad1b9dbd26` | sabi ng isang lalaki: "sa iyo ba ang pitakang ito?" | SA-bee nang ee-SANG la-LA-kee: "sa ee-YO ba ang pee-TA-kang ee-TO?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `ed6c00fa33` | "oo! salamat!" sabi ni Ana. | "O-o! sa-LA-mat!" SA-bee nee A-na. | The lost wallet: “Yes! Thank you!” said Ana. |  |
+| `fe9022c188` | sa huli, masaya siya. "salamat sa Diyos!" | sa HOO-lee, ma-sa-YA sha. "sa-LA-mat sa jos!" | The lost wallet: In the end she was happy. “Thank God!” |  |
